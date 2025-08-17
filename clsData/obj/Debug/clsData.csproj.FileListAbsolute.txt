@@ -1,0 +1,6 @@
+C:\Users\FALCON\Desktop\windows Forms Projects C#\Bank_Project\clsData\bin\Debug\clsData.dll
+C:\Users\FALCON\Desktop\windows Forms Projects C#\Bank_Project\clsData\bin\Debug\clsData.pdb
+C:\Users\FALCON\Desktop\windows Forms Projects C#\Bank_Project\clsData\obj\Debug\clsData.csproj.AssemblyReference.cache
+C:\Users\FALCON\Desktop\windows Forms Projects C#\Bank_Project\clsData\obj\Debug\clsData.csproj.CoreCompileInputs.cache
+C:\Users\FALCON\Desktop\windows Forms Projects C#\Bank_Project\clsData\obj\Debug\clsData.dll
+C:\Users\FALCON\Desktop\windows Forms Projects C#\Bank_Project\clsData\obj\Debug\clsData.pdb

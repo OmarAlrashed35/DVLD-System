@@ -1,0 +1,413 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{63074132-D894-4147-AD5B-0FE78687535A}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>DVLD_MyProject</RootNamespace>
+    <AssemblyName>DVLD_MyProject</AssemblyName>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="clsGlobal.cs" />
+    <Compile Include="Form1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form1.Designer.cs">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form2.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form2.Designer.cs">
+      <DependentUpon>Form2.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_AddNewLocalApplication.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_AddNewLocalApplication.Designer.cs">
+      <DependentUpon>Frm_AddNewLocalApplication.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_AddNewUser.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_AddNewUser.Designer.cs">
+      <DependentUpon>Frm_AddNewUser.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frm_AddPerson.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frm_AddPerson.Designer.cs">
+      <DependentUpon>frm_AddPerson.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_ChengePassword.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_ChengePassword.Designer.cs">
+      <DependentUpon>Frm_ChengePassword.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_Detain_Release.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_Detain_Release.Designer.cs">
+      <DependentUpon>Frm_Detain_Release.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_Drivers.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_Drivers.Designer.cs">
+      <DependentUpon>Frm_Drivers.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_InternationalLicenseCard.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_InternationalLicenseCard.Designer.cs">
+      <DependentUpon>Frm_InternationalLicenseCard.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_IssueLicense.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_IssueLicense.Designer.cs">
+      <DependentUpon>Frm_IssueLicense.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_LicenseHistory.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_LicenseHistory.Designer.cs">
+      <DependentUpon>Frm_LicenseHistory.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_Login.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_Login.Designer.cs">
+      <DependentUpon>Frm_Login.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_ManageApplicationTypes.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_ManageApplicationTypes.Designer.cs">
+      <DependentUpon>Frm_ManageApplicationTypes.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_ManageDetainedLicenses.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_ManageDetainedLicenses.Designer.cs">
+      <DependentUpon>Frm_ManageDetainedLicenses.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_ManageLocalLicenseApplications.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_ManageLocalLicenseApplications.Designer.cs">
+      <DependentUpon>Frm_ManageLocalLicenseApplications.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_ManageTestTypes.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_ManageTestTypes.Designer.cs">
+      <DependentUpon>Frm_ManageTestTypes.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_ManageUsers.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_ManageUsers.Designer.cs">
+      <DependentUpon>Frm_ManageUsers.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_Manage_InternationalLicense.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_Manage_InternationalLicense.Designer.cs">
+      <DependentUpon>Frm_Manage_InternationalLicense.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_NewInternationalLicense_App.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_NewInternationalLicense_App.Designer.cs">
+      <DependentUpon>Frm_NewInternationalLicense_App.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_RenewLicense.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_RenewLicense.Designer.cs">
+      <DependentUpon>Frm_RenewLicense.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_Replacement.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_Replacement.Designer.cs">
+      <DependentUpon>Frm_Replacement.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_ShowLDL_Detilse.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_ShowLDL_Detilse.Designer.cs">
+      <DependentUpon>Frm_ShowLDL_Detilse.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_ShowLicenseInfo.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_ShowLicenseInfo.Designer.cs">
+      <DependentUpon>Frm_ShowLicenseInfo.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_ShowUserDetailes.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_ShowUserDetailes.Designer.cs">
+      <DependentUpon>Frm_ShowUserDetailes.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_AddTestAppintment.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_AddTestAppintment.Designer.cs">
+      <DependentUpon>Frm_AddTestAppintment.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_TakeTest.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_TakeTest.Designer.cs">
+      <DependentUpon>Frm_TakeTest.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_VisionTestAppointments.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_VisionTestAppointments.Designer.cs">
+      <DependentUpon>Frm_VisionTestAppointments.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="ShowPersonDetails.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ShowPersonDetails.Designer.cs">
+      <DependentUpon>ShowPersonDetails.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UserControls\ctrl_InternationalLicenseInfo.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UserControls\ctrl_InternationalLicenseInfo.Designer.cs">
+      <DependentUpon>ctrl_InternationalLicenseInfo.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UserControls\Ctrl_LicenseCard_WithFilter.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UserControls\Ctrl_LicenseCard_WithFilter.Designer.cs">
+      <DependentUpon>Ctrl_LicenseCard_WithFilter.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UserControls\ctrl_LicenseInfoCard.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UserControls\ctrl_LicenseInfoCard.Designer.cs">
+      <DependentUpon>ctrl_LicenseInfoCard.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UserControls\ctrl_PersonCard.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UserControls\ctrl_PersonCard.Designer.cs">
+      <DependentUpon>ctrl_PersonCard.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UserControls\ctrl_SearchPerson.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UserControls\ctrl_SearchPerson.Designer.cs">
+      <DependentUpon>ctrl_SearchPerson.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UserControls\ctrl_ShowApplicationDetilse.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UserControls\ctrl_ShowApplicationDetilse.Designer.cs">
+      <DependentUpon>ctrl_ShowApplicationDetilse.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UserControls\ctrl_ShowLocalApplicationDetilse.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UserControls\ctrl_ShowLocalApplicationDetilse.Designer.cs">
+      <DependentUpon>ctrl_ShowLocalApplicationDetilse.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UserControls\ctrl_UserCard.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UserControls\ctrl_UserCard.Designer.cs">
+      <DependentUpon>ctrl_UserCard.cs</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="Form1.resx">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form2.resx">
+      <DependentUpon>Form2.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_AddNewLocalApplication.resx">
+      <DependentUpon>Frm_AddNewLocalApplication.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_AddNewUser.resx">
+      <DependentUpon>Frm_AddNewUser.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frm_AddPerson.resx">
+      <DependentUpon>frm_AddPerson.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_ChengePassword.resx">
+      <DependentUpon>Frm_ChengePassword.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_Detain_Release.resx">
+      <DependentUpon>Frm_Detain_Release.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_Drivers.resx">
+      <DependentUpon>Frm_Drivers.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_InternationalLicenseCard.resx">
+      <DependentUpon>Frm_InternationalLicenseCard.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_IssueLicense.resx">
+      <DependentUpon>Frm_IssueLicense.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_LicenseHistory.resx">
+      <DependentUpon>Frm_LicenseHistory.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_Login.resx">
+      <DependentUpon>Frm_Login.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_ManageApplicationTypes.resx">
+      <DependentUpon>Frm_ManageApplicationTypes.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_ManageDetainedLicenses.resx">
+      <DependentUpon>Frm_ManageDetainedLicenses.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_ManageLocalLicenseApplications.resx">
+      <DependentUpon>Frm_ManageLocalLicenseApplications.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_ManageTestTypes.resx">
+      <DependentUpon>Frm_ManageTestTypes.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_ManageUsers.resx">
+      <DependentUpon>Frm_ManageUsers.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_Manage_InternationalLicense.resx">
+      <DependentUpon>Frm_Manage_InternationalLicense.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_NewInternationalLicense_App.resx">
+      <DependentUpon>Frm_NewInternationalLicense_App.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_RenewLicense.resx">
+      <DependentUpon>Frm_RenewLicense.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_Replacement.resx">
+      <DependentUpon>Frm_Replacement.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_ShowLDL_Detilse.resx">
+      <DependentUpon>Frm_ShowLDL_Detilse.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_ShowLicenseInfo.resx">
+      <DependentUpon>Frm_ShowLicenseInfo.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_ShowUserDetailes.resx">
+      <DependentUpon>Frm_ShowUserDetailes.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_AddTestAppintment.resx">
+      <DependentUpon>Frm_AddTestAppintment.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_TakeTest.resx">
+      <DependentUpon>Frm_TakeTest.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_VisionTestAppointments.resx">
+      <DependentUpon>Frm_VisionTestAppointments.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <EmbeddedResource Include="ShowPersonDetails.resx">
+      <DependentUpon>ShowPersonDetails.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UserControls\ctrl_InternationalLicenseInfo.resx">
+      <DependentUpon>ctrl_InternationalLicenseInfo.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UserControls\Ctrl_LicenseCard_WithFilter.resx">
+      <DependentUpon>Ctrl_LicenseCard_WithFilter.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UserControls\ctrl_LicenseInfoCard.resx">
+      <DependentUpon>ctrl_LicenseInfoCard.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UserControls\ctrl_PersonCard.resx">
+      <DependentUpon>ctrl_PersonCard.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UserControls\ctrl_SearchPerson.resx">
+      <DependentUpon>ctrl_SearchPerson.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UserControls\ctrl_ShowApplicationDetilse.resx">
+      <DependentUpon>ctrl_ShowApplicationDetilse.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UserControls\ctrl_ShowLocalApplicationDetilse.resx">
+      <DependentUpon>ctrl_ShowLocalApplicationDetilse.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UserControls\ctrl_UserCard.resx">
+      <DependentUpon>ctrl_UserCard.cs</DependentUpon>
+    </EmbeddedResource>
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\clsBusiness\clsBusiness.csproj">
+      <Project>{9e61ecd8-c3c9-4d85-929b-8e955e07e26a}</Project>
+      <Name>clsBusiness</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup />
+  <ItemGroup>
+    <None Include="Resources\boy.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\girl.png" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>
